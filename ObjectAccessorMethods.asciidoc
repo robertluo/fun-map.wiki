@@ -56,4 +56,4 @@ These `numbers-obj` objects are immutable data, but if we like mutable data stru
 (:average mutable-numbers) ;=> 9.2
 ----
 
-We made no changes to the code, the `numbers-obj` is now mutable!
+We made no changes to the code, created a mutable `numbers-obj`!
