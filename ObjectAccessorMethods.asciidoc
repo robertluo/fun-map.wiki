@@ -11,7 +11,7 @@ As fun-map can wrap functions inside, like this:
      :average (fnk [cnt sum] (float (/ sum cnt)))}))
 ----
 
-Does it look like a constructor for a _class_ `numbers`, which has property accessor like `:cnt`, `:sum`, `:average`? Indeed, you can access these properties as if it is a stored one.
+Does it look like a constructor for a _class_ `numbers`, which has property accessor like `:cnt`, `:sum`, `:average`? Indeed, you can access these properties as if they are stored inside.
 
 [source, clojure]
 ----
