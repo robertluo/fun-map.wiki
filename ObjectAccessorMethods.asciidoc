@@ -39,10 +39,10 @@ This `:average>` looks just like a method of `numbers-with-methods` object from 
 [source, clojure]
 ----
 (defmacro .-
-  [method-name obj & args]
+  [obj method-name & args]
   `(('~method-name ~obj) ~@args))
 
-(.- :average> numbers-1 numbers-2) ;=> true
+(.- numbers-1 :average> numbers-2) ;=> true
 ----
 
 These `numbers-obj` objects are immutable data, but if we like mutable data structure like in another OO, nothing stops we do so:
